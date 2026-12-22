@@ -1,36 +1,5 @@
-# packaging
-pip>=9
-setuptools>=26
-twine
-wheel>=0.29
-
-# data science
-numpy
-pandas
-
-# visualisations
-matplotlib
-seaborn
-geopandas
-plotly
-folium
-mapclassify
-
-# tests/linter
-black
-coverage
-flake8
-pytest
-yapf
-
-# API
-gcsfs
-google-cloud-storage
-mlflow
-s3fs
-
-# utilities
-six>=1.14
-joblib
-memoized-property
-termcolor
+streamlit==1.65.0
+pandas==2.3.3
+numpy==2.2.6
+matplotlib==3.10.9
+plotly==7.2.0

@@ -1,0 +1,14 @@
+*.egg-info
+.coverage
+.ipynb_checkpoints
+.DS_Store
+notebooks/
+*.csv
+**/__pycache__/
+.env
+
+# Local Python environment
+.venv/
+
+# Local editor settings
+.vscode/

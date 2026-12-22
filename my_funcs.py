@@ -4,6 +4,7 @@ import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
 import plotly.graph_objects as go
+import streamlit as st
 
 def int_map():
     # Load both datasets
@@ -96,4 +97,4 @@ def bar_chart():
 
     # Display
 
-    plt.show()
+    st.pyplot(plt, use_container_width=True)

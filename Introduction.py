@@ -31,7 +31,7 @@ st.write('''Imagine you are carrying a mirror in front of you, at arms’ length
     Now imagine that this mirror is in fact society, with dimensions larger than your mind can fathom, each of \
     which offers too much information to process.  This is how I felt as an autistic adult looking for work.''')
 st.image('visuals/luis-villasmil-gzb4RKX-pdc-unsplash.jpg', caption=None,
-width=None, use_column_width=None, clamp=False, channels="RGB", output_format="auto")
+width="content", use_column_width=None, clamp=False, channels="RGB", output_format="auto")
 st.caption("Photo of a mirror by [Luis Villasmil](https://unsplash.com/@villxsmil?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) on [Unsplash](https://unsplash.com/s/photos/mirror?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)")
 st.markdown('''The purposes of me creating this app are threefold:
 1.	To share my experience of applying for work, including three case studies;
@@ -82,7 +82,7 @@ st.markdown('#### A note on Neurodiversity ♾️')
 col1, col2, col3 = st.columns([1,1,1])
 with col2:
     st.image('visuals/rsz_stockvault-brain-connections-creativity-and-intelligence-concept193493.jpg', caption=None,
-width=None, use_column_width=None, clamp=False, channels="RGB", output_format="auto")
+width="content", use_column_width=None, clamp=False, channels="RGB", output_format="auto")
     st.caption('Picture of a human brain by Jack Moreh, available from [stockvault](https://www.stockvault.net/photo/193493/brain-connections-creativity-and-intelligence-concept#)')
 st.markdown('''Please be mindful that **everyone is neurodiverse**.  That's the opinion of Judy Singer, the sociologist who \
     coined the term back in the late 90s.  Read this [blog post](https://neurodiversity2.blogspot.com/p/what.html) for proof.  \
@@ -200,7 +200,7 @@ fig.update_layout(
     )]
 )
 # Plot the fig
-st.plotly_chart(fig,use_container_width=True)
+st.plotly_chart(fig, width="stretch")
 st.caption('Fig 1: World autism prevalence map.')
 
     # Narrative
@@ -263,7 +263,6 @@ ax2.spines['left'].set_visible(False)
 ax2.set_xticks([])
 ax2.set_xticklabels([])
 ax2.invert_yaxis()
-plt.show()
 
 st.pyplot(fig3, ax2)
 st.caption('Fig 3: Bottom 5 countries with the lowest autism prevalence.')

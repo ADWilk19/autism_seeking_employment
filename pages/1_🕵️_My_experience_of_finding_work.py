@@ -111,7 +111,6 @@ plt.tick_params(bottom = False)
 plt.legend()
 
 # Display
-plt.show()
 st.pyplot(fig, ax)
 st.caption('Fig 4: Bar chart showing the interview scores I gave to organisations A, B, and C.')
 st.markdown('''It can be seen from Fig 4, above, that with the exeception of the Location metric, none of the \
